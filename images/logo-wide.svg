@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="550"
+   height="128"
+   viewBox="0 0 550 128"
+   version="1.1"
+   id="SVGRoot"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   sodipodi:docname="ActivPass-Wide-Small.svg"
+   inkscape:export-filename="C:\Users\Henrik Peters\Desktop\ActivPass-Icon.png"
+   inkscape:export-xdpi="96.687172"
+   inkscape:export-ydpi="96.687172"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2.0000001"
+     inkscape:cx="221.74999"
+     inkscape:cy="-10.25"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="2560"
+     inkscape:window-height="1361"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:grid-bbox="true"
+     inkscape:pagecheckerboard="true"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1" />
+  <defs
+     id="defs5036">
+    <rect
+       x="409"
+       y="97"
+       width="95"
+       height="30.999998"
+       id="rect358" />
+  </defs>
+  <metadata
+     id="metadata5039">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Ebene 1">
+    <ellipse
+       style="opacity:1;fill:#7683c1;fill-opacity:1;stroke:none;stroke-width:3.85532;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path4498"
+       cx="63.476505"
+       cy="64.067398"
+       rx="62.169701"
+       ry="63.157681" />
+    <path
+       style="fill:#333333;fill-opacity:1;stroke-width:0.41032"
+       d="m 63.570084,29.006922 c -12.08597,-0.05094 -21.925349,9.706687 -21.976221,21.792654 -0.03527,8.354114 4.687048,15.999238 12.17414,19.704815 l -3.377495,23.634168 c -0.338518,2.393392 1.326349,4.606943 3.719745,4.945446 0.202692,0.02882 0.407505,0.04383 0.612259,0.04383 h 17.508022 c 2.417186,0.0246 4.396573,-1.914818 4.420824,-4.332004 0.0025,-0.222798 -0.01421,-0.446391 -0.04622,-0.666735 L 73.227652,70.494924 C 80.623251,66.793839 85.311191,59.253513 85.359152,50.984333 85.410085,38.898354 75.656034,29.057796 63.570054,29.00693 Z"
+       id="path4527"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccscccccc" />
+    <text
+       xml:space="preserve"
+       id="text356"
+       style="white-space:pre;shape-inside:url(#rect358);display:inline;fill:#000000" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:85.3333px;font-family:'Century Gothic';-inkscape-font-specification:'Century Gothic Bold';white-space:pre;inline-size:0;fill:#000000"
+       x="319"
+       y="81"
+       id="text418"
+       transform="translate(-181.07084,14.916654)"><tspan
+         id="tspan416"
+         x="319"
+         y="81"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:85.3333px;font-family:'Century Gothic';-inkscape-font-specification:'Century Gothic Bold'">ActivPass</tspan></text>
+  </g>
+</svg>

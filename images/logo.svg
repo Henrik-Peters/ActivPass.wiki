@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="256px"
+   height="256px"
+   viewBox="0 0 256 256"
+   version="1.1"
+   id="SVGRoot"
+   inkscape:version="0.92.1 r15371"
+   sodipodi:docname="ActivPass-Icon.svg"
+   inkscape:export-filename="C:\Users\Henrik Peters\Desktop\ActivPass-Icon.png"
+   inkscape:export-xdpi="96.687172"
+   inkscape:export-ydpi="96.687172">
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2.8284272"
+     inkscape:cx="65.158751"
+     inkscape:cy="159.97534"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="2560"
+     inkscape:window-height="1361"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:grid-bbox="true"
+     inkscape:pagecheckerboard="true" />
+  <defs
+     id="defs5036" />
+  <metadata
+     id="metadata5039">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Ebene 1">
+    <ellipse
+       style="opacity:1;fill:#7683c1;fill-opacity:1;stroke:none;stroke-width:7.75793839;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path4498"
+       cx="128"
+       cy="128"
+       rx="125.1022"
+       ry="127.09029" />
+    <path
+       style="fill:#333333;fill-opacity:1;stroke-width:0.825674"
+       d="m 128.1883,57.448873 c -24.32023,-0.102502 -44.119714,19.532471 -44.222082,43.852697 -0.07097,16.81073 9.431604,32.19478 24.497652,39.6514 l -6.79643,47.55832 c -0.68119,4.81615 2.66897,9.27041 7.48513,9.95157 0.40787,0.058 0.82001,0.0882 1.23203,0.0882 h 35.23086 c 4.86403,0.0495 8.84709,-3.85313 8.89589,-8.71716 0.005,-0.44833 -0.0286,-0.89826 -0.093,-1.34165 l -6.79642,-47.55833 c 14.88194,-7.44758 24.31534,-22.62075 24.41185,-39.26057 0.10249,-24.320248 -19.52529,-44.122104 -43.84554,-44.22446 z"
+       id="path4527"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccscccccc" />
+  </g>
+</svg>
