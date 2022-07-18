@@ -5,25 +5,25 @@ You can get the latest stable release from GitHub Releases:
 
 ## Install
 The executable can be placed anywhere, but it makes sense to
-restrict the write permissions to the executable. A reasonable
-path for the application is:
+restrict the write permissions to the executable. The executable
+will only run on win-x64. A reasonable path for the application is:
 
-`C:\Program Files (x86)\ActivPass\ActivPass.exe`
+`C:\Program Files\ActivPass\ActivPass.exe`
 
 For normal users without admin rights, write access to the application
 in the file system should be prohibited. This is recommended for security
 reasons to prevent manipulation of the executable. For quick access, a
 shortcut on the desktop or in the Start menu is useful.
 
-The .Net Framework is required for execution, the corresponding version
+The .Net environment is required for execution, the corresponding version
 can be found in the readme. You may need to install the corresponding
-.Net Framework version additionally.
+.Net environment version additionally.
 
 **The following checklist summarizes the installation points:**
 * Install the application in the recommended path
 * Restrict write permissions in the file system for normal users
 * Create desktop or start menu link for easy access
-* Install .Net Framework when needed
+* Install .Net environment when needed
 * Verify the file checksum
 
 ## Verify
