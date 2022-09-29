@@ -1,4 +1,4 @@
-## Create a new container
+## Create container
 In ActivPass password entries are stored together in one
 unit, this unit is called `container`. All entries from one
 container are managed, stored, exported and encrypted together.
@@ -21,4 +21,8 @@ each time the container is opened.
 
 The master password is very critical for security. Since ActivPass
 uses an offline system, there is no recovery option for the
-container file.
+container file. Nevertheless, the master password should be
+long and complex enough to prevent brute force attacks.
+
+> :warning: **If the master password is lost, access to all container data is lost forever**:
+You need to take care of safekeeping
