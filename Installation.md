@@ -32,7 +32,7 @@ manipulations of the executable. Get the file hash of the local installation
 by using the following commands on the command line or in Power Shell:
 
 ```powershell
-cd "C:\Program Files (x86)\ActivPass"
+cd "C:\Program Files\ActivPass"
 certutil -hashfile "ActivPass.exe" SHA256
 ```
 
