@@ -32,5 +32,4 @@ opening the editor. In addition, entries can be deleted from the container.
 
 [[https://raw.githubusercontent.com/wiki/Henrik-Peters/ActivPass/images/entry-overview.svg|width=500px]]
 
-> ℹ️ **Use CTRL+C while hovering over an entry preview to copy the password to the clipboard**:
-This is the fastest way to copy
+> ℹ️ **Use CTRL+C while hovering over an entry preview to copy the password to the clipboard**
