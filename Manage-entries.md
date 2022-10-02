@@ -22,3 +22,15 @@ contains the following attributes:
 All container data is encrypted, which means that you can also store sensitive
 information in the notes. However, the password field has the advantage of not
 displaying the plaintext value in the user interface when using the editor.
+
+## Entry preview
+In the container view, a preview is displayed for each password entry. Click on
+the entry to open the editor for this element. In addition, a right-click on the
+preview box opens a context menu with further options. In the context menu some
+values like username or password can be copied directly to the clipboard without
+opening the editor. In addition, entries can be deleted from the container.
+
+[[https://raw.githubusercontent.com/wiki/Henrik-Peters/ActivPass/images/entry-overview.svg|width=500px]]
+
+> ℹ️ **If the master password is lost, access to all container data is lost forever**:
+This is the fastest way to copy
